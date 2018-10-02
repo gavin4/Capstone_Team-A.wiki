@@ -4,7 +4,7 @@ This can be a place to store team notes and progress on our project. And we can 
  
 ## Current meetings:
 * **Weekly Sprint Planning and Work Session:** Wednesday's 6:40 - 8:30(ish) @ Capstone Lab.
-* **Weekly Retrospective/Review:** Mondays 6:30 - 7:30 @ Location TBD
+* **Weekly Retrospective/Review:** Mondays 6:30 - 7:30 @ FAB 130 (Fishbowl)
 * **Daily Standups:** Thursday-Monday mornings from 9am - 9:15am via Google Hangouts.
  
 ## Meeting Minutes / Sprint Notes:
