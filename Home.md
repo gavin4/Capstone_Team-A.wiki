@@ -7,6 +7,9 @@ This can be a place to store team notes and progress on our project. And we can 
 * **Weekly Retrospective/Review:** Mondays 6:30 - 7:30 @ Location TBD
 * **Daily Standups:** Thursday-Monday mornings from 9am - 9:15am via Google Hangouts.
  
+## Meeting Minutes / Sprint Notes:
+* [[Sprint 1 Review|Sprint-1-Review]]
+
 ## Development Notes / Important Links: 
 * We can list items here. 
 * To-do's and team notes. 
