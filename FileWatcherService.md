@@ -1,6 +1,6 @@
 Notes on the file watcher service:
 
-# Mozilla's Event Handling System
+## Mozilla's Event Handling System
 WatchedErrorEvent
 * aOnError - nsMainThreadPtrHandle<nsINativeFileWatcherErrorCallback>&
 * aError - const nsresult&
