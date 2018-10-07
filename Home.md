@@ -15,5 +15,13 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * [The mozilla-central online code browser.](https://dxr.mozilla.org/mozilla-central/source/)).
 
 ## A guide to use Linux inotify (edited by Baiwei):
-* Step 1, find the example code from INOTIFY(7) Introduction Page --- For convenience, I extract the example code to my personal page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
-* Step 2, log into linux machine, create new directory (eg. ~/baiwei/Capstone) , and create a C File (eg. ~/baiwei/Casptone/example.c). Copy the INOTIFY(7) exmple code to your C file.  
+* **Step 1, find the example code from INOTIFY(7) Introduction Page.**
+* --- For convenience, I extract the code to my cecs page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
+* **Step 2, Create a C file on your linux machine** 
+* --- Create new directory (eg. ~/baiwei/Capstone) , and a C File (eg. ~/baiwei/Casptone/example.c). Copy the inotify example code to your C file. 
+* **Step 3, Comply the code (gcc -g example.c)** 
+* --- Run the code and provide the directory you would like inotify to monitor. (eg. ./a.out  ~/baiwei/Casptone)
+* **Step 4, Stay there. Now open a new terminal and cd to the dir as you like to monitor**
+* --- (eg.  cd ~/baiwei/Capstone)
+* **Look at both terminals.** 
+* --- Each time you modify sth under the monitored directory (create/delete/copy..), the other terminal with prompt the message (eg. IN_OPEN: /u/baiwei/Capstone [directory], IN_CLOSE_WRITE: /u/baiwei/Capstone [directory])
