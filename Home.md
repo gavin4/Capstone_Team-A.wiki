@@ -14,4 +14,4 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * [SCRUM Backlog (GitKraken Glo Board)](https://app.gitkraken.com/glo/board/W6b4XoWGZA4AVnQl)  
 * [The mozilla-central online code browser.](https://dxr.mozilla.org/mozilla-central/source/)).
 
-## A guide to use inotify on Linux:
+## A guide to use inotify on Linux (Baiwei):
