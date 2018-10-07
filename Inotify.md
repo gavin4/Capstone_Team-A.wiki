@@ -15,6 +15,9 @@ mv -f watched_file.new watched_file
 
 This is problematic because inotify watches files [based on inodes](https://www.tldp.org/LDP/tlk/fs/filesystem.html), and the saved file will have a new inode #. So the filewatcher believes the watched file no longer exists. The only immediate solution I see to this is to watch directories instead of files, where these changes are properly reported. It's also possible that we can detect this, haven't found a way yet.
 
+Edit, Possible solution to this:
+> To handle both save strategies, watch the directory and filter both `close_write` and `moved_to` events for `watched_file`.
+
 Source: <br>
 [1] - https://www.tldp.org/LDP/tlk/fs/filesystem.html <br>
 [2] - https://unix.stackexchange.com/questions/188873/using-inotifywait-along-with-vim
