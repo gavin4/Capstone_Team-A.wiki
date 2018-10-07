@@ -22,7 +22,7 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * **Step 3, Comply the code (gcc -g example.c)** 
 * --- Run the code and PROVIDE the DIRECTORY you want inotify to monitor. 
 * --- The format is:  ./a.out  ~/baiwei/Casptone
-* **Step 4, Stay there. Open a new terminal and cd to the directory being monitored by inotify**
+* **Step 4, Stay there. Open a new terminal and go to the directory currently being monitored.**
 * --- (eg.  cd ~/baiwei/Capstone)
 * **Step 5, Look at both terminals.** 
 * --- Each time you modify something under the directory being monitored (vim.. /rm.. /cp..), the terminal with inofity running will prompt the message (eg. IN_OPEN: /u/baiwei/Capstone [directory], IN_CLOSE_WRITE: /u/baiwei/Capstone [directory])
