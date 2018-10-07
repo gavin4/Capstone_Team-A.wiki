@@ -16,12 +16,12 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 
 ## A guide to use Linux inotify (edited by Baiwei):
 * **Step 1, find the example code from INOTIFY(7) Introduction Page.**
-* --- For convenience, I extract the code to my cecs page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
-* **Step 2, Create a C file in your linux machine** 
-* --- Create new directory (eg. ~/baiwei/Capstone) , and a C File (eg. ~/baiwei/Casptone/example.c). Copy the inotify example code to your C file. 
+* --- For convenience, I extract the code to my CECS page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
+* **Step 2, Copy the code to a .c file in your linux machine** 
+* --- First, create new directory (eg. ~/baiwei/Capstone) , and a .c file (eg. ~/baiwei/Casptone/example.c). Copy the inotify example code (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt) to your .c file. 
 * **Step 3, Comply the code (gcc -g example.c)** 
-* --- Run the code and provide the directory you would like inotify to monitor. (eg. ./a.out  ~/baiwei/Casptone)
-* **Step 4, Stay there. Now open a new terminal and cd to the dir as you like to monitor**
+* --- Run the code and provide the directory you would like the inotify to monitor. (eg.   ./a.out  ~/baiwei/Casptone)
+* **Step 4, Stay there. Open a new terminal and cd to the directory being monitored by inotify**
 * --- (eg.  cd ~/baiwei/Capstone)
-* **Look at both terminals.** 
-* --- Each time you modify sth under the monitored directory (create/delete/copy..), the other terminal with prompt the message (eg. IN_OPEN: /u/baiwei/Capstone [directory], IN_CLOSE_WRITE: /u/baiwei/Capstone [directory])
+* **Step 5, Look at both terminals.** 
+* --- Each time you modify something under the directory being monitored (vim.. /rm.. /cp..), the terminal with inofity running will prompt the message (eg. IN_OPEN: /u/baiwei/Capstone [directory], IN_CLOSE_WRITE: /u/baiwei/Capstone [directory])
