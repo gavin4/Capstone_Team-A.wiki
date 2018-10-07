@@ -18,7 +18,7 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * **Step 1, find the example code from INOTIFY(7) Introduction Page.**
 * --- For convenience, I extract the code to my CECS page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
 * **Step 2, Copy the code to a .c file in your linux machine** 
-* --- First, create new directory (eg. ~/baiwei/Capstone) , and a .c file (eg. ~/baiwei/Casptone/example.c). Copy the inotify example code (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt) to your .c file. 
+* --- First, create new directory (eg. ~/baiwei/Capstone) , and a .c file under it (eg. ~/baiwei/Casptone/example.c). Copy the inotify example code (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt) to your .c file. 
 * **Step 3, Comply the code (gcc -g example.c)** 
 * --- Run the code and provide the directory you would like the inotify to monitor. (eg.   ./a.out  ~/baiwei/Casptone)
 * **Step 4, Stay there. Open a new terminal and cd to the directory being monitored by inotify**
