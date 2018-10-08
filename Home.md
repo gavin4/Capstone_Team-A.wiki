@@ -15,8 +15,8 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * [The mozilla-central online code browser.](https://dxr.mozilla.org/mozilla-central/source/)).
 
 ## A guide to use Linux inotify (created by Baiwei):
-* **Step 1, find the example code from INOTIFY(7) Introduction Page (http://man7.org/linux/man-pages/man7/inotify.7.html).**
-* --- For convenience, I extract the example code to my CECS page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
+* **Step 1, find the example code near 2/3 of INOTIFY(7) Introduction Page (http://man7.org/linux/man-pages/man7/inotify.7.html).**
+* --- For convenience, I extract the part of example code to my CECS page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
 * **Step 2, Copy the code to a .c file in your linux machine** 
 * --- First, create new directory (eg. `~/baiwei/Capstone`) , and a .c file under it (eg. `~/baiwei/Casptone/example.c`). Copy the inotify example code (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt) to your .c file. 
 * **Step 3, Comply the code (`gcc -g example.c`)** 
