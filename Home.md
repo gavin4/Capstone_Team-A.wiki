@@ -8,7 +8,9 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * **Daily Standups:** Thursday-Monday mornings from 9am - 9:15am via Google Hangouts. 
  
 ## Meeting Minutes / Sprint Notes:
-* [[Sprint 1 Review|Sprint-1-2-Retro-Review]] 
+* [[Sprint 1 and 2 Retrospective + Review|Sprint-1-2-Retro-Review]]  
+  * [[Inotify Notes and Deliverables (+ Guide!)|Inotify]]
+* [[Sprint 3 Restrospective + Review|Sprint-3-Retro-Review]]
 
 ## Development Notes / Important Links: 
 * [SCRUM Backlog (GitKraken Glo Board)](https://app.gitkraken.com/glo/board/W6b4XoWGZA4AVnQl)  
