@@ -1,6 +1,6 @@
 # Welcome to the Capstone_Team-A wiki. 
  
-A place to store team notes and progress on our capstone project: Adding APIs into Firefox's [Gecko toolkit](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) to aid in the development of plugins and tools that allow the [decentralized web](https://dci.mit.edu/decentralizedweb/) to properly function.
+A place to store team notes and progress on our capstone project: Adding APIs into Firefox's [Gecko toolkit](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) to aid in the development of plugins and tools for the [decentralized web movement](https://dci.mit.edu/decentralizedweb/).
 
 ## Current meetings:
 * **Weekly Sprint Planning and Work Session:** Wednesday's 6:40 - 8:30(ish) @ Capstone Lab.
