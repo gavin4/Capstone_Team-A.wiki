@@ -9,7 +9,7 @@ Main focus on these two weeks was on investigation of the following areas:
 * Run expanded inotify example using signal handling instead of polling.
 * Modify existing windows filewatcher to remove windows-specific calls, in the first stages of converting it to a linux implementation.
 
-Progress was great, and deliverables and examples were provided at all due dates.
+Progress was great, and [[deliverables and examples were provided|Inotify]]  at all due dates.
 
 ## Retrospective Notes (Copied from Anonymous Sticky-Note Exercise) 
 ### Great :)
