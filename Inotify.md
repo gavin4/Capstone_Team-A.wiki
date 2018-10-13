@@ -1,7 +1,8 @@
-# Test program
+## Test program
 * The source code for this test program can be found [here](http://man7.org/linux/man-pages/man7/inotify.7.html)
+* Repository with signal-driven inotify implementation [can be found here](https://github.com/tegan-lamoureux/inotify-file-watcher).
 
-# A guide to use Linux inotify (created by Baiwei):
+## A guide to use Linux inotify (created by Baiwei):
 * **Step 1, find the example code near 2/3 of INOTIFY(7) Introduction Page (http://man7.org/linux/man-pages/man7/inotify.7.html).**
 * --- For convenience, I extract the example code to my CECS page. (http://web.cecs.pdx.edu/~baiwei/file/inotify.txt)
 * **Step 2, Copy the code to a `.c file` in your linux machine** 
@@ -14,7 +15,7 @@
 * **Step 5, Look at both terminals.** 
 * --- Each time you modify something (`vim`.. /`rm`.. /`cp`..) under the monitored directory, the other terminal (with inofity running) will prompt the message (eg. `IN_OPEN: /u/baiwei/Capstone [directory]`)
 
-# Troubleshooting
+## Troubleshooting
 Tips and tricks based on problems we've run into. 
 
 ### inotify quits watching and reporting changes to my file!
