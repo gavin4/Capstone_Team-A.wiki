@@ -13,5 +13,6 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 * [[Sprint 3 Restrospective + Review|Sprint-3-Retro-Review]]
 
 ## Development Notes / Important Links: 
+* [[Setting up Qt Creator to build Mozilla|Setting-up-Qt-Creator-for-Building-and-Testing-Mozilla-Central]]
 * [SCRUM Backlog (GitKraken Glo Board)](https://app.gitkraken.com/glo/board/W6b4XoWGZA4AVnQl)  
 * [The mozilla-central online code browser.](https://dxr.mozilla.org/mozilla-central/source/)).
