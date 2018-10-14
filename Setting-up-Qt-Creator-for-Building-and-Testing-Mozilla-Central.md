@@ -21,6 +21,10 @@ Take advantage of some of the great features of Qt Creator:
 * Right click on any symbol, method, or class to jump to the implementation of definition, or to find all usages of that symbol.
 * Take advantage of the robust refactoring features (right click on a symbol, select refactor, and it will intelligently walk you through a safe renaming procedure.)
 
+**Note:** that it may be useful to disable clang static analysis, since it will generate quite a lot of warnings due to the ridiculous size of the project. This is found in "Help->Manage Plugins":
+
+![Disable Clang Qt](https://i.imgur.com/Y5sscVW.png)
+
 ## Configuration with Mach to build mozilla-central.
 1. Once your project is loaded, click on the wrench icon [Projects] in the left toolbar to set up the build and run settings.
 2. Delete the existing step for building with make and add a custom step to use mach (in the top level directory) with the argument `build`, like so:
