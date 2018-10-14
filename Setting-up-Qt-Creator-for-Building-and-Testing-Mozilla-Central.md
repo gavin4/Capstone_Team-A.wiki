@@ -12,7 +12,7 @@
 1. Open Qt Creator. Select `New Project` on the welcome screen.
 2. Choose `Import Project->Import Existing Project`
 3. When asked for a location, choose the top-level mozilla-central directory. 
-4. When selecting which files to add, I don't reccomend going through the list (spoiler: it's *a lot of files*). Instead, it may just be helpful to add the following to your filter list: `*.build; *.idl; *.js; *.py; *.conf; *.ini`
+4. When selecting which files to add, I don't recommend going through the list (spoiler: it's *a lot of files*). Instead, it may just be helpful to add the following to your filter list: `*.build; *.idl; *.js; *.py; *.conf; *.ini`
 5. Give it a name, press next a few more times, and your editor is set up to browse mozilla-central!
 
 Take advantage of some of the great features of Qt Creator:
