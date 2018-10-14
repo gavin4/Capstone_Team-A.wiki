@@ -10,6 +10,7 @@ A place to store team notes and progress on our capstone project: Adding APIs in
 ## Meeting Minutes / Sprint Notes:
 * [[Sprint 1 and 2 Retrospective + Review|Sprint-1-2-Retro-Review]]  
   * [[Inotify Notes and Deliverables (+ Guide!)|Inotify]]
+  * [[Notes on FileWatcherService|FileWatcherService]]
 * [[Sprint 3 Restrospective + Review|Sprint-3-Retro-Review]]
 
 ## Development Notes / Important Links: 
