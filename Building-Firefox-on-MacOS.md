@@ -41,7 +41,7 @@ brew install openssl readline sqlite3 xz zlib
 - Install Xcode
 Can be done via the app store.
 
-## Now you are ready to follow the Firefox MacOS dev page instructions: https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Mac_OS_X_Prerequisites
+Now you are ready to follow the Firefox MacOS dev page instructions: https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Mac_OS_X_Prerequisites
 
 - Run bootstrap.py
 Once you have the pyenv 2.7.11 activated, you should be able to run the bootstrap.py file.
