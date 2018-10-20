@@ -1,13 +1,19 @@
 Building Firefox on MacOS is more steps than the Mozilla site mentions. So here we go:
 
 - Get Homebrew:
-```/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 - Get pyenv:
-```brew install pyenv```
+```
+brew install pyenv
+```
 
 - Get pyenv-virtual env:
-```brew install pyenv-virtualenv```
+```
+brew install pyenv-virtualenv
+```
 
 - Add pyenv init to your shell to enable shims and autocompletion. (If you are not using bash, place this in the appropriate file for your shell.) After this completes, restart your shell.
 ```
@@ -41,7 +47,9 @@ Can be done via the app store.
 Once you have the pyenv 2.7.11 activated, you should be able to run the bootstrap.py file.
 
 - Clone the Hg repo with mozilla-central if it was not downloaded by the boostrap.py file.
-```hg clone https://hg.mozilla.org/mozilla-central/```
+```
+hg clone https://hg.mozilla.org/mozilla-central/
+```
 
 - Build Firefox
 ```
